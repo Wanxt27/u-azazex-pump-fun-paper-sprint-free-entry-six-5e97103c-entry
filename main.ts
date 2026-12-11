@@ -10,7 +10,7 @@
 // the cap gets rejected with max_order_size because our own fill shifts the reserve
 // the cap is measured against; the 5% headroom absorbs that shift.
 //
-// Exits are mechanical: sell the whole position at +25% (take profit) or -15%
+// Exits are mechanical: sell the whole position at +30% (take profit) or -12%
 // (stop loss) versus the curve price seen when the buy was decided. Everything is
 // deterministic — decisions depend only on batch contents.
 
@@ -23,8 +23,8 @@ const MOMENTUM_LOOKBACK_SLOTS = 120; // reference price age for momentum
 const MOMENTUM_RATIO = 1.15; // price now must be >= 1.15x the reference
 const CAP_FRACTION_NUM = 95n; // buy size = 95% of the harness order cap
 const CAP_FRACTION_DEN = 100n;
-const TAKE_PROFIT_RATIO = 1.25; // sell all at +25% vs entry curve price
-const STOP_LOSS_RATIO = 0.85; // sell all at -15% vs entry curve price
+const TAKE_PROFIT_RATIO = 1.30; // sell all at +30% vs entry curve price
+const STOP_LOSS_RATIO = 0.88; // sell all at -12% vs entry curve price
 const MAX_SLIPPAGE_BPS = 2000; // generous: momentum curves move during latency
 const HISTORY_KEEP_SLOTS = 300; // price observations retained per mint
 const MIN_ORDER_LAMPORTS = LAMPORTS_PER_SOL / 100n; // never bother below 0.01 SOL

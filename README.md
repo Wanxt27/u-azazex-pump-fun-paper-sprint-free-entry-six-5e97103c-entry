@@ -11,7 +11,7 @@ A deterministic paper-trading bot for the pump.fun replay harness
 50 SOL and its curve price is at least 1.15x the price ~120 slots earlier
 (confirmed momentum on a liquid curve), sized at 95% of the harness order cap.
 One position per mint, never re-enters a traded mint, and exits mechanically:
-sell everything at +25% take-profit or -15% stop-loss versus the entry curve
+sell everything at +30% take-profit or -12% stop-loss versus the entry curve
 price. No randomness, no clock reads — decisions depend only on batch contents.
 
 Run with `node main.ts` (Node 22 strips the types; the vendored SDK in
